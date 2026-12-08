@@ -323,7 +323,7 @@ if(!empty($resultado)){
                 <td class="header-text">Cargo:</td>
                 <?php if($resp['pkcliente'] == '115' || $resp['pkcliente'] == '407' || $resp['pkcliente'] == '475'|| $resp['pkcliente'] == '806'){ ?>
                     <td valign="top" class="header-folio" style="font-weight:bold;">Number Vendor:</td>
-                    <td valign="top">1163335</td>
+                    <td valign="top">1304860</td>
                 <?php } ?>
             </tr>
             <tr>
